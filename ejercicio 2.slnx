@@ -1,7 +1,30 @@
-<Solution>
-  <Configurations>
-    <Platform Name="x64" />
-    <Platform Name="x86" />
-  </Configurations>
-  <Project Path="ejercicio 2/ejercicio 2.vcxproj" />
-</Solution>
+#include <iostream>
+using namespace std;
+
+float sumar(float a, float b) { return a + b; }
+float restar(float a, float b) { return a - b; }
+float multiplicar(float a, float b) { return a * b; }
+float dividir(float a, float b) {
+    if (b == 0) {
+        cout << "Error: No se puede dividir entre cero." << endl;
+        return 0;
+    }
+    return a / b;
+}
+
+int main() {
+    float num1, num2;
+    int opcion;
+
+    cout << "=== Calculadora Basica ===" << endl;
+    cout << "1. Sumar" << endl;
+    cout << "2. Restar" << endl;
+    cout << "3. Multiplicar" << endl;
+    cout << "4. Dividir" << endl;
+    cout << "Elige una opcion: ";
+    cin >> opcion;
+
+    cout << "Ingresa el primer numero: ";
+    cin >> num1;
+    cout << "Ingresa el segundo numero: ";
+    cin >> num2;
